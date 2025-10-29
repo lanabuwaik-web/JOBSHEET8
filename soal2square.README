@@ -1,0 +1,21 @@
+Pertanyaan percobaan 2
+
+1. Perhatikan perulangan luar. Jika pada sintaks for, inisialisasi iOuter=1 diubah menjadi 
+   iOuter=0, apa yang akibatnya? Mengapa bisa demikian? 
+2. Kembalikan program semula dimana inisialisasi iOuter=1. Kemudian perhatikan 
+   perulangan dalam, Jika pada sintaks for, inisialisasi i=1 diubah menjadi i=0, apa yang 
+   akibatnya? Mengapa bisa demikian? 
+3. Jadi, apakah perbedaan kegunaan antara perulangan luar dengan perulangan yang 
+   berada didalamnya? 
+4. Mengapa perlu ditambahkan sintaks System.out.println(); di bawah perulangan 
+   dalam? Apa akibatnya jika sintaks tersebut dihilangkan? 
+5. Silakan commit dan push ke repository Anda.
+
+jawab
+
+1. output baris akan menjadi 1 lebih banyak dari N, karena N sendiri <= lalu hitungan dimulai dari 0 ke N, bukan 1 ke N. 
+2. output kolom akan menjadi 1 lebih banyak dari N, karena N sendiri <= lalu hitungan dimulai dari 0 ke N, bukan 1 ke N. 
+3. perulangan luar mengatur baris dan dalam mengatur kolom.
+4. berfungsi sebagai enter agar setelah perulangan dalam selesai akan mengisi kolom selanjutnya, jika dihilangkan hanya akan menampilkan output (*) yang sebaris.
+5. done
+
